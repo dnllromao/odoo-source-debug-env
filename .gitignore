@@ -1,0 +1,10 @@
+# Configuration
+config/odoo.conf
+odoo_pg_pass
+
+# Odoo source
+odoo/
+
+# VS Code
+.vscode/*
+!.vscode/launch.json
